@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Will You Be My Valentine?</title>
+<style>
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  height: 100vh;
+  padding-top: 100px;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  margin: 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#yesBtn {
+  background-color: #ff4d6d;
+  color: white;
+}
+
+#noBtn {
+  background-color: #555;
+  color: white;
+}
+
+#message {
+  margin-top: 40px;
+  font-size: 22px;
+  font-weight: bold;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+</style>
+</head>
+<body>
+
+<h1>Will You Be My Valentine? 💖</h1>
+
+<button id="yesBtn" onclick="yesClicked()">Yes 💘</button>
+<button id="noBtn" onclick="noClicked()">No 😢</button>
+
+<div id="message"></div>
+
+<script>
+function yesClicked() {
+  document.getElementById("message").innerHTML =
+  "Yayyyy ❤️ You just made me the happiest person alive!";
+}
+
+function noClicked() {
+  document.getElementById("message").innerHTML =
+  "I know I can never be good enough for you…<br><br>" +
+  "but still I’ve always loved you with everything I had…<br><br>" +
+  "I still love you ❤️";
+}
+</script>
+
+</body>
+</html>
